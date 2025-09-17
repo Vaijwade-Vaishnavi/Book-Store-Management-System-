@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Store Management System</title>
+    <link rel="stylesheet" type="text/css" href="{{url_for('static', filename='style.css')}}">
+    <style>
+        .img-container {
+            text-align: center; /* Center the image horizontally */
+            margin-top: 50px;   /* Optional: add space from the top */
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+        
+    </style>
+</head>
+<body>
+    <h1>Book Store Management System</h1>
+    <div class="img-container">
+         <img src="{{url_for('static', filename='bg.png')}}" height="400px" width="300px"  alt="books" >
+    </div>
+</body>
+</html>

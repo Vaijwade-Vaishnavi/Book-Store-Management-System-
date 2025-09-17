@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+<h2>Book Inventory</h2>
+<a href="/add_book" class="btn">Add New Book</a>
+<table border="1" cellpadding="10" cellspacing="0">
+    <tr>
+        <th>Book ID</th>
+        <th>Title</th>
+        <th>Author</th>
+        <th>Price</th>
+        <th>Quantity</th>
+    </tr>
+    {% for book in books %}
+    <tr>
+        <td>{{ book.book_id }}</td>
+        <td>{{ book.title }}</td>
+        <td>{{ book.author }}</td>
+        <td>{{ book.price }}</td>
+        <td>{{ book.quantity }}</td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}
